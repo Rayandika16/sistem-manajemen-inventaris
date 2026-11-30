@@ -1,4 +1,4 @@
-# Sistem Inventori - PT Hamparan Artha Citra (HAC)
+# Sistem Inventori - Proyek Kerja Praktik (KP)
 
 Aplikasi web manajemen inventori berbasis **PHP Native**, **MySQL**, **Bootstrap 4**, dan **SweetAlert2**. Sistem ini mengelola stok barang, transaksi barang masuk & keluar, alur persetujuan (approval) permintaan barang, serta pencetakan laporan secara multi-role.
 
