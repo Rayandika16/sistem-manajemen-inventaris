@@ -1,0 +1,8 @@
+RewriteEngine On
+RewriteBase /admin/
+
+# /admin/home -> index.php?page=home
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ index.php?page=$1 [L,QSA]
+
+# /admin/home/editdata -> index.php?page=home&aksi=editdata
+RewriteRule ^([a-zA-Z0-9_-]+)/([a-zA-Z0-9_-]+)/?$ index.php?page=$1&aksi=$2 [L,QSA]
